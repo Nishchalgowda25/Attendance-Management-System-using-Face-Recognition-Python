@@ -14,7 +14,9 @@ It captures and stores facial data, then compares it with the data in the databa
 ---
 
 ## LinkedIn Page 🌐  
-You can follow me on LinkedIn for updates, connections, and endorsements: [Vignesh Ramesh](https://www.linkedin.com/in/vigneshramesh-13j01).
+You can follow me on LinkedIn for updates, connections, and endorsements: linkedin.com/in/nishchal-gowda-b-r-32284a260
+
+
 
 ---
 ### Steps for Setup:  ⚙📂
